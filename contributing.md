@@ -1,2 +1,10 @@
 # Contributing
 Again, this is a school project, so we are not allowed to use code other people write (except for a skeleton our teacher gave us). However, you can still contribute and write code for this project (we just wont let you fork it to the branch).
+
+## How to Contribute
+
+### Step 1: Clone the repository
+
+If you have not already, [download Github Desktop](https://desktop.github.com/).
+
+Then [download the repository to your computer](github-mac://openRepo/https://github.com/DJMcoder/snake).
