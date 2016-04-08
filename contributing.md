@@ -3,8 +3,14 @@ Again, this is a school project, so we are not allowed to use code other people 
 
 ## How to Contribute
 
-### Step 1: Clone the repository
+### Step 1: Download BlueJ
+
+This is an easy step. [Download BlueJ from their website](http://www.bluej.org/).
+
+### Step 2: Clone the repository
 
 If you have not already, [download Github Desktop](https://desktop.github.com/).
 
-Then [download the repository to your computer](github-mac://openRepo/https://github.com/DJMcoder/snake).
+Then [download the repository to your computer](github-mac://openRepo/https://github.com/DJMcoder/snake). Make sure to download it so you can access it from BlueJ.
+
+Now you have it on your computer!
